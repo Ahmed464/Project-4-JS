@@ -20,7 +20,12 @@ body {
 }
 
 .nav-link{
-    font-size: 22px;
+    font-size: 25px;
+}
+
+#cartCount{
+    color: red;
+    font-size: 20px;
 }
 
 .card-img-left {
